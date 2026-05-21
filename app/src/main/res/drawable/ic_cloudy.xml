@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Сонце (часткове) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M20,20 A8,8 0 1,1 19.999,20 Z" />
+
+    <!-- Хмара -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M42,34 A8,8 0 0,0 34,26 A10,10 0 0,0 14,30 A6,6 0 0,0 16,42 L40,42 A6,6 0 0,0 42,34 Z" />
+</vector>

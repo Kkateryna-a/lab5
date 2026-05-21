@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Хмара -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M42,28 A8,8 0 0,0 34,20 A10,10 0 0,0 14,24 A6,6 0 0,0 16,36 L40,36 A6,6 0 0,0 42,28 Z" />
+
+    <!-- Краплі дощу -->
+    <path
+        android:strokeColor="#4FC3F7"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M20,40 L18,48 M28,40 L26,48 M36,40 L34,48" />
+</vector>

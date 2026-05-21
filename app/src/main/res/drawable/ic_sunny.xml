@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Сонце -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M28,18 A10,10 0 1,1 27.999,18 Z" />
+
+    <!-- Промені -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M28,6 L28,10 M28,46 L28,50 M6,28 L10,28 M46,28 L50,28
+                          M12.7,12.7 L15.5,15.5 M40.5,40.5 L43.3,43.3
+                          M43.3,12.7 L40.5,15.5 M15.5,40.5 L12.7,43.3" />
+</vector>

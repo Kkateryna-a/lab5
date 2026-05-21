@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+
+    <!-- Темна хмара -->
+    <path
+        android:fillColor="#455A64"
+        android:pathData="M42,26 A8,8 0 0,0 34,18 A10,10 0 0,0 14,22 A6,6 0 0,0 16,34 L40,34 A6,6 0 0,0 42,26 Z" />
+
+    <!-- Блискавка -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M30,34 L24,44 L28,44 L22,54 L34,40 L30,40 Z" />
+</vector>
